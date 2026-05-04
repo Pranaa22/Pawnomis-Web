@@ -1,0 +1,10 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1000" fill="#f5f5f5"/>
+  <rect x="40" y="40" width="720" height="920" fill="none" stroke="#111111" stroke-opacity="0.15" stroke-width="4"/>
+  <text x="50%" y="48%" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#111111" fill-opacity="0.55" letter-spacing="6">
+    PAWNOMIS
+  </text>
+  <text x="50%" y="53%" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#111111" fill-opacity="0.45" letter-spacing="4">
+    IMAGE PLACEHOLDER
+  </text>
+</svg>
